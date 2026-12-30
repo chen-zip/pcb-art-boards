@@ -1,6 +1,6 @@
 # 双面 PCB 艺术板
 
-17 件作品，34 个面。点击图片查看大图，点击 **下载 .epro2** 保存单件工程，在嘉立创 EDA 专业版中打开。
+18 件作品，36 个面。点击图片查看大图，点击 **下载 .epro2** 保存单件工程，在嘉立创 EDA 专业版中打开。
 
 [哈利波特系列](#哈利波特系列)　·　[我的世界](#我的世界)　·　[羊年](#羊年)　·　[罗小黑](#罗小黑)　·　[其他作品](#其他作品)
 
@@ -33,6 +33,7 @@
 <table>
 <tr><th>作品与工程</th><th>正面</th><th>背面</th></tr>
 <tr><td width="190"><strong>月下回首</strong><br>三羊登高 · 70 × 98 mm<br><br><a href="https://raw.githubusercontent.com/chen-zip/pcb-art-boards/main/%E7%BE%8A%E5%B9%B4/%E6%9C%88%E4%B8%8B%E5%9B%9E%E9%A6%96_70x98mm/%E4%B8%81%E6%9C%AA%E7%BE%8A%E5%B9%B4-%E5%90%89%E7%BE%8A%E5%91%88%E7%91%9E-70x98mm-%E6%9C%88%E4%B8%8B%E5%9B%9E%E9%A6%96-%E5%8F%8C%E9%9D%A2%E5%BD%A9%E8%89%B2%E8%89%BA%E6%9C%AF%E6%9D%BF.epro2">下载 .epro2</a><br>3.65 MB · <a href="羊年/月下回首_70x98mm">源文件</a></td><td align="center"><a href="gallery\11-front.webp"><img src="gallery\11-front.webp" width="320" alt="月下回首 · 正面"></a></td><td align="center"><a href="gallery\11-back.webp"><img src="gallery\11-back.webp" width="320" alt="月下回首 · 背面"></a></td></tr>
+<tr><td width="190"><strong>月下回首 · 红金挂坠</strong><br>三羊登高 · 42 × 60 mm<br>红色阻焊 · 白色普通丝印 · 沉金<br>顶部挂孔 Ø3.2 mm<br><br><a href="https://raw.githubusercontent.com/chen-zip/pcb-art-boards/main/%E7%BE%8A%E5%B9%B4/%E6%9C%88%E4%B8%8B%E5%9B%9E%E9%A6%96_%E7%BA%A2%E9%87%91%E6%8C%82%E5%9D%A0_42x60mm/%E4%B8%81%E6%9C%AA%E7%BE%8A%E5%B9%B4-%E6%9C%88%E4%B8%8B%E5%9B%9E%E9%A6%96%E4%B8%8E%E4%B8%89%E7%BE%8A%E7%99%BB%E9%AB%98-%E7%BA%A2%E9%87%91%E5%8F%8C%E9%9D%A2%E6%8C%82%E5%9D%A0.epro2">下载 .epro2</a><br>0.43 MB · <a href="羊年/月下回首_红金挂坠_42x60mm">源文件</a></td><td align="center"><a href="羊年/月下回首_红金挂坠_42x60mm/图稿/正面.png"><img src="羊年/月下回首_红金挂坠_42x60mm/图稿/正面.png" width="320" alt="红金挂坠 · 正面"></a></td><td align="center"><a href="羊年/月下回首_红金挂坠_42x60mm/图稿/背面.png"><img src="羊年/月下回首_红金挂坠_42x60mm/图稿/背面.png" width="320" alt="红金挂坠 · 背面"></a></td></tr>
 <tr><td width="190"><strong>青岳灵羊</strong><br>三阳开泰 · 90 × 90 mm<br><br><a href="https://raw.githubusercontent.com/chen-zip/pcb-art-boards/main/%E7%BE%8A%E5%B9%B4/%E9%9D%92%E5%B2%B3%E7%81%B5%E7%BE%8A_90x90mm/%E4%B8%81%E6%9C%AA%E7%BE%8A%E5%B9%B4-%E5%90%89%E7%BE%8A%E5%91%88%E7%91%9E-90x90mm-%E9%9D%92%E5%B2%B3%E7%81%B5%E7%BE%8A-%E5%8F%8C%E9%9D%A2%E5%BD%A9%E8%89%B2%E8%89%BA%E6%9C%AF%E6%9D%BF.epro2">下载 .epro2</a><br>3.98 MB · <a href="羊年/青岳灵羊_90x90mm">源文件</a></td><td align="center"><a href="gallery\12-front.webp"><img src="gallery\12-front.webp" width="320" alt="青岳灵羊 · 正面"></a></td><td align="center"><a href="gallery\12-back.webp"><img src="gallery\12-back.webp" width="320" alt="青岳灵羊 · 背面"></a></td></tr>
 </table>
 
